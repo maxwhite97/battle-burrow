@@ -1,0 +1,423 @@
+{
+"version": 1,
+"achievements": [
+{
+"id": "games1",
+"name": "Erster Spatenstich",
+"desc": "Spiele 1 Partie zu Ende.",
+"stat": "games",
+"n": 1
+},
+{
+"id": "games5",
+"name": "Stammgast",
+"desc": "Spiele 5 Partien zu Ende.",
+"stat": "games",
+"n": 5
+},
+{
+"id": "games25",
+"name": "Veteran der Buddelei",
+"desc": "Spiele 25 Partien zu Ende.",
+"stat": "games",
+"n": 25
+},
+{
+"id": "games100",
+"name": "Hundert Hügel",
+"desc": "Spiele 100 Partien zu Ende.",
+"stat": "games",
+"n": 100
+},
+{
+"id": "wins1",
+"name": "Siegerpfote",
+"desc": "Gewinne 1 Partie.",
+"stat": "wins",
+"n": 1
+},
+{
+"id": "wins10",
+"name": "Seriensieger",
+"desc": "Gewinne 10 Partien.",
+"stat": "wins",
+"n": 10
+},
+{
+"id": "wins50",
+"name": "Legende der Löcher",
+"desc": "Gewinne 50 Partien.",
+"stat": "wins",
+"n": 50
+},
+{
+"id": "kos1",
+"name": "Abgeräumt",
+"desc": "Schicke 1 Gegner nach Hause.",
+"stat": "kos",
+"n": 1
+},
+{
+"id": "kos25",
+"name": "Aufräumkommando",
+"desc": "Schicke 25 Gegner nach Hause.",
+"stat": "kos",
+"n": 25
+},
+{
+"id": "kos100",
+"name": "Großreinemachen",
+"desc": "Schicke 100 Gegner nach Hause.",
+"stat": "kos",
+"n": 100
+},
+{
+"id": "kos500",
+"name": "Der Hausmeister",
+"desc": "Schicke 500 Gegner nach Hause.",
+"stat": "kos",
+"n": 500
+},
+{
+"id": "dmg500",
+"name": "Kräftig ausgeteilt",
+"desc": "Verursache insgesamt 500 Schaden.",
+"stat": "dmg",
+"n": 500
+},
+{
+"id": "dmg5000",
+"name": "Schwergewicht",
+"desc": "Verursache insgesamt 5000 Schaden.",
+"stat": "dmg",
+"n": 5000
+},
+{
+"id": "dmg25000",
+"name": "Naturgewalt",
+"desc": "Verursache insgesamt 25000 Schaden.",
+"stat": "dmg",
+"n": 25000
+},
+{
+"id": "drown1",
+"name": "Badetag",
+"desc": "Schubse 1 Gegner ins Wasser.",
+"stat": "drowns",
+"n": 1
+},
+{
+"id": "drown20",
+"name": "Bademeister",
+"desc": "Schubse 20 Gegner ins Wasser.",
+"stat": "drowns",
+"n": 20
+},
+{
+"id": "mis1",
+"name": "Missionsstart",
+"desc": "Schließe 1 Mission ab.",
+"stat": "missions",
+"n": 1
+},
+{
+"id": "mis10",
+"name": "Unterwegs",
+"desc": "Schließe 10 Missionen ab.",
+"stat": "missions",
+"n": 10
+},
+{
+"id": "mis25",
+"name": "Halbzeit",
+"desc": "Schließe 25 Missionen ab.",
+"stat": "missions",
+"n": 25
+},
+{
+"id": "mis50",
+"name": "Untergrundkönig",
+"desc": "Schließe 50 Missionen ab.",
+"stat": "missions",
+"n": 50
+},
+{
+"id": "stars15",
+"name": "Sternengucker",
+"desc": "Sammle 15 Kampagnensterne.",
+"stat": "stars",
+"n": 15
+},
+{
+"id": "stars60",
+"name": "Sternensammler",
+"desc": "Sammle 60 Kampagnensterne.",
+"stat": "stars",
+"n": 60
+},
+{
+"id": "stars150",
+"name": "Galaxie im Bau",
+"desc": "Sammle 150 Kampagnensterne.",
+"stat": "stars",
+"n": 150
+},
+{
+"id": "wave5",
+"name": "Wellenreiter",
+"desc": "Erreiche Welle 5 im Überlebensmodus.",
+"stat": "wave",
+"n": 5,
+"max": true
+},
+{
+"id": "wave10",
+"name": "Fels in der Brandung",
+"desc": "Erreiche Welle 10 im Überlebensmodus.",
+"stat": "wave",
+"n": 10,
+"max": true
+},
+{
+"id": "wave20",
+"name": "Unverwüstlich",
+"desc": "Erreiche Welle 20 im Überlebensmodus.",
+"stat": "wave",
+"n": 20,
+"max": true
+},
+{
+"id": "crate10",
+"name": "Kistenöffner",
+"desc": "Sammle 10 Versorgungskisten.",
+"stat": "crates",
+"n": 10
+},
+{
+"id": "crate100",
+"name": "Logistikzentrum",
+"desc": "Sammle 100 Versorgungskisten.",
+"stat": "crates",
+"n": 100
+},
+{
+"id": "items10",
+"name": "Alles ausprobieren",
+"desc": "Benutze 10 verschiedene Gegenstände.",
+"stat": "itemsUsed",
+"n": 10,
+"max": true
+},
+{
+"id": "items25",
+"name": "Sortimentskenner",
+"desc": "Benutze 25 verschiedene Gegenstände.",
+"stat": "itemsUsed",
+"n": 25,
+"max": true
+},
+{
+"id": "items45",
+"name": "Komplettes Inventar",
+"desc": "Benutze 45 verschiedene Gegenstände.",
+"stat": "itemsUsed",
+"n": 45,
+"max": true
+},
+{
+"id": "worlds5",
+"name": "Reiselustig",
+"desc": "Spiele in 5 verschiedenen Welten.",
+"stat": "worldsPlayed",
+"n": 5,
+"max": true
+},
+{
+"id": "worlds15",
+"name": "Weltenbummler",
+"desc": "Spiele in 15 verschiedenen Welten.",
+"stat": "worldsPlayed",
+"n": 15,
+"max": true
+},
+{
+"id": "bighit",
+"name": "Volltreffer",
+"desc": "Verursache mit einer Aktion mindestens 60 Schaden.",
+"stat": "bestHit",
+"n": 60,
+"max": true
+},
+{
+"id": "hugehit",
+"name": "Rumms des Jahres",
+"desc": "Verursache mit einer Aktion mindestens 120 Schaden.",
+"stat": "bestHit",
+"n": 120,
+"max": true
+},
+{
+"id": "triple",
+"name": "Dreifachschlag",
+"desc": "Schalte in einem Zug drei Gegner aus.",
+"stat": "bestMulti",
+"n": 3,
+"max": true
+},
+{
+"id": "double",
+"name": "Doppelpack",
+"desc": "Schalte in einem Zug zwei Gegner aus.",
+"stat": "bestMulti",
+"n": 2,
+"max": true
+},
+{
+"id": "flawless",
+"name": "Blütenweißes Fell",
+"desc": "Gewinne, ohne eine Figur zu verlieren.",
+"stat": "flawless",
+"n": 1
+},
+{
+"id": "lastone",
+"name": "Der letzte Wühler",
+"desc": "Gewinne mit nur einer verbliebenen Figur.",
+"stat": "lastone",
+"n": 1
+},
+{
+"id": "self",
+"name": "Autsch!",
+"desc": "Triff dich selbst.",
+"stat": "selfhits",
+"n": 1
+},
+{
+"id": "duck",
+"name": "Quietschfidel",
+"desc": "Triff einen Gegner mit der Gummiente.",
+"stat": "hit_gummiente",
+"n": 1
+},
+{
+"id": "chicken",
+"name": "Federvieh",
+"desc": "Triff einen Gegner mit dem Gummihuhn.",
+"stat": "hit_gummihuhn",
+"n": 1
+},
+{
+"id": "anvil",
+"name": "Plattgemacht",
+"desc": "Triff einen Gegner mit dem Amboss.",
+"stat": "hit_amboss",
+"n": 1
+},
+{
+"id": "cheese",
+"name": "Alles Käse",
+"desc": "Triff einen Gegner mit dem rollenden Käse.",
+"stat": "hit_kaese",
+"n": 1
+},
+{
+"id": "hammer",
+"name": "Hammerharter Typ",
+"desc": "Triff 20 Gegner mit dem Gummihammer.",
+"stat": "hit_gummihammer",
+"n": 20
+},
+{
+"id": "ice",
+"name": "Eiszeit",
+"desc": "Friere zehn Figuren ein.",
+"stat": "frozen",
+"n": 10
+},
+{
+"id": "rope",
+"name": "Schwungvoll",
+"desc": "Benutze den Enterhaken 50-mal.",
+"stat": "use_enterhaken",
+"n": 50
+},
+{
+"id": "jet",
+"name": "Abheber",
+"desc": "Benutze das Jetpack zehnmal.",
+"stat": "use_jetpack",
+"n": 10
+},
+{
+"id": "tele",
+"name": "Weg war er",
+"desc": "Benutze den Teleporter zehnmal.",
+"stat": "use_teleporter",
+"n": 10
+},
+{
+"id": "barrel",
+"name": "Kettenreaktion",
+"desc": "Bringe insgesamt 25 Fässer zum Platzen.",
+"stat": "barrels",
+"n": 25
+},
+{
+"id": "dig",
+"name": "Landschaftsgärtner",
+"desc": "Löse 200 Explosionen aus.",
+"stat": "booms",
+"n": 200
+},
+{
+"id": "tour",
+"name": "Pokalschrank",
+"desc": "Gewinne ein Turnier.",
+"stat": "tournaments",
+"n": 1
+},
+{
+"id": "expert",
+"name": "Meisterklasse",
+"desc": "Besiege ein Expertenteam.",
+"stat": "winsExpert",
+"n": 1
+},
+{
+"id": "map",
+"name": "Architekt",
+"desc": "Speichere eine eigene Karte.",
+"stat": "mapsSaved",
+"n": 1
+},
+{
+"id": "replay",
+"name": "Regisseur",
+"desc": "Speichere eine Wiederholung.",
+"stat": "replaysSaved",
+"n": 1
+},
+{
+"id": "team",
+"name": "Modeschöpfer",
+"desc": "Bearbeite ein Team im Teameditor.",
+"stat": "teamsEdited",
+"n": 1
+},
+{
+"id": "hours1",
+"name": "Zeit vergeht",
+"desc": "Spiele insgesamt eine Stunde.",
+"stat": "minutes",
+"n": 60
+},
+{
+"id": "hours10",
+"name": "Untertage-Schicht",
+"desc": "Spiele insgesamt zehn Stunden.",
+"stat": "minutes",
+"n": 600
+}
+]
+}

@@ -1,0 +1,19 @@
+{
+"version": 1,
+"defaults": {"turnTime":45,"retreat":4,"hp":100,"teamSize":4,"sdRound":12,"waterRise":22,"windMax":1,"grav":1,"fallDmg":true,"ammo":1,"crateProb":0.45,"pick":false,"handover":true,"maxRounds":60,
+ "ev":{"crates":true,"heal":true,"wind":true,"grav":false,"water":false,"weather":true,"movers":false,"portals":false,"gifts":false,"quake":false,"mech":true}},
+"modes": [
+{"id":"classic","name":"Klassisches Spiel","desc":"Vier gegen vier, alle Gegenstände, faire Regeln.","icon":"farbball","teams":["human","ai"],"rules":{}},
+{"id":"vsai","name":"Einzelspieler gegen KI","desc":"Du gegen ein bis sieben Computerteams.","icon":"gummihammer","teams":["human","ai","ai"],"rules":{}},
+{"id":"local","name":"Lokaler Mehrspieler","desc":"Zwei bis acht Spieler teilen sich ein Gerät.","icon":"huepfball","teams":["human","human"],"rules":{}},
+{"id":"mixed","name":"Gemischte Teams","desc":"Menschen und KI treten bunt gemischt an, auf Wunsch verbündet.","icon":"bumerang","teams":["human","human","ai","ai"],"sides":[0,1,0,1],"rules":{}},
+{"id":"suddendeath","name":"Sudden Death","desc":"Das Wasser steigt ab der ersten Runde. Beeilung!","icon":"wasserballon","teams":["human","ai"],"rules":{"sdRound":1,"turnTime":30,"waterRise":30}},
+{"id":"chaos","name":"Zufallschaos","desc":"Alle Ereignisse an, zufällige Ausrüstung, kurze Züge.","icon":"ueberraschung","teams":["human","ai","ai"],"rules":{"turnTime":30,"crateProb":0.9,"random":true,"windMax":1.6,"ev":{"grav":true,"movers":true,"portals":true,"gifts":true,"quake":true}}},
+{"id":"custom","name":"Eigene Regeln","desc":"Jeden Parameter selbst einstellen.","icon":"windumkehrer","teams":["human","ai"],"rules":{},"open":true},
+{"id":"spectator","name":"KI gegen KI","desc":"Zurücklehnen und zuschauen.","icon":"discokugel","teams":["ai","ai"],"rules":{"handover":false}},
+{"id":"survival","name":"Überlebensmodus","desc":"Welle um Welle neuer Gegner. Wie lange hältst du durch?","icon":"schild","teams":["human","ai"],"special":"survival","rules":{"sdRound":999,"maxRounds":999,"crateProb":0.8,"handover":false}},
+{"id":"training","name":"Trainingsmodus","desc":"Unendlich viele Gegenstände, Zielscheiben, kein Zeitdruck.","icon":"federball","teams":["human"],"special":"training","rules":{"turnTime":0,"sdRound":999,"maxRounds":999,"infinite":true,"handover":false,"teamSize":1,"ev":{"crates":false,"heal":false}}},
+{"id":"skill","name":"Geschicklichkeit","desc":"Sterne sammeln gegen die Uhr, mit Seil, Jetpack und Sprungkraft.","icon":"enterhaken","special":"skill","teams":["human"],"rules":{}},
+{"id":"puzzle","name":"Physikrätsel","desc":"Wenige Gegenstände, knifflige Ziele. Eine Lösung findet sich immer.","icon":"magnetkugel","special":"puzzle","teams":["human"],"rules":{}}
+]
+}
