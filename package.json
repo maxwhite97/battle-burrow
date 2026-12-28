@@ -1,0 +1,12 @@
+{
+  "name": "battle-burrow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "python3 tools/build.py",
+    "check": "python3 tools/build.py --check",
+    "test": "node tests/run-node.mjs"
+  }
+}
