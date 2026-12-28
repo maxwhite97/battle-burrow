@@ -1,0 +1,16 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><title>Battle Burrow – Tests</title>
+<style>body{font:15px/1.5 system-ui;margin:2rem;background:#fbf5e9;color:#2c1b3d}li.ok::marker{content:"✔ ";color:#2a8a4a}li.bad{color:#b3261e}li.bad::marker{content:"✘ "}</style>
+<h1>Tests</h1><p id="sum">läuft …</p><ol id="l"></ol>
+<script type="module">
+import { loadData } from '../js/engine/data.js';
+import { tests } from './suite.js';
+const only = new URLSearchParams(location.search).get('f'), data = await loadData('../'), R = (window.RESULT = { ok: 0, bad: [], done: false });
+for (const t of tests(data)) {
+  if (only && !t.name.includes(only)) continue;
+  const li = document.createElement('li'), t0 = performance.now(); R.now = t.name;
+  try { await t.f(); R.ok++; li.className = 'ok'; li.textContent = `${t.name} (${Math.round(performance.now() - t0)} ms)`; }
+  catch (e) { R.bad.push(`${t.name}: ${e.message} ${(e.stack || '').split('\n').slice(1, 4).join(' | ')}`); li.className = 'bad'; li.textContent = `${t.name}: ${e.message}`; }
+  document.getElementById('l').append(li); await new Promise((r) => setTimeout(r));
+}
+R.done = true; document.getElementById('sum').textContent = `${R.ok} bestanden, ${R.bad.length} fehlgeschlagen`;
+</script></html>
